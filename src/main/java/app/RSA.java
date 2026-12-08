@@ -33,7 +33,14 @@ public class RSA {
             d++;
         }
 
-        return new RSAKeys(p, q, n, phi, e, d);
+        return RSAKeys.builder()
+            .p(p)
+            .q(q)
+            .n(n)
+            .phi(phi)
+            .e(e)
+            .d(d)
+            .build();
 
     }
 
